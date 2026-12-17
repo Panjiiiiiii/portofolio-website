@@ -5,6 +5,15 @@
     "height": 1250,
     "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JQBdmUGUg2AAgpzyMEYMEAADOLEB/uizaZ+BSbs5TA5O9aQ/H8RVqGHEUZlxGm9uuCcVyvoh3wNbO/L4NR12zGbxrzV6df74gjPHhljsF/j4uj1fWjEBgU2edwEh6T129iju+o5IovoWShsgAAA=="
   },
+  "web-zakat": {
+    "src": "/projects/web-zakat/frame.webp",
+    "width": 1440,
+    "height": 1024,
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAsAA4BaJZwAAvrfaK4AAP7yELFhKmih4hyGwwMrk/4oy6wAAA==",
+    "frame": "laptop",
+    "source": "cover.webp",
+    "sourceHash": "c0b58342bd8dc0f5cdb08fdcdbb3913463613ae5"
+  },
   "w-spread": {
     "src": "/projects/w-spread/frame.webp",
     "width": 824,

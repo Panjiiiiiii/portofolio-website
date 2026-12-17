@@ -40,6 +40,19 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "web-zakat",
+    frame: "laptop",
+    focusY: 0,
+    trim: { left: 325, right: 325, bottom: 177 }, // empty page margins around the 1190px content column
+    title: "Mosque Zakat System",
+    role: "Full-stack Developer",
+    year: "2026",
+    stack: ["Next.js", "TypeScript", "Supabase"],
+    description:
+      "Zakat management app for Masjid Roudhotul Jannah, with separate access for admins, zakat collectors and neighborhood coordinators. It records donations, tracks rice stock and distribution, and exports Excel reports.",
+    link: { type: "private" },
+  },
+  {
     slug: "w-spread",
     frame: "phone",
     focusY: 0,
