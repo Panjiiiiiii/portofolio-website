@@ -100,5 +100,8 @@ export const stack = {
   tools: [
     { id: "github", name: "GitHub" },
     { id: "figma", name: "Figma" },
+    { id: "notion", name: "Notion" },
+    { id: "clickup", name: "ClickUp" },
+    { id: "jira", name: "Jira" },
   ],
 };

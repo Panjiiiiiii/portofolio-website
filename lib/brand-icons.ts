@@ -1,11 +1,14 @@
 // Brand logos come from the `simple-icons` package (CC0). Nothing is hand-drawn or invented.
 import {
+  siClickup,
   siExpo,
   siExpress,
   siFigma,
   siGithub,
+  siJira,
   siLaravel,
   siNextdotjs,
+  siNotion,
   siPostgresql,
   siReact,
 } from "simple-icons";
@@ -25,4 +28,7 @@ export const brandIcons: Record<string, BrandIcon> = {
   expo: { title: "Expo", path: siExpo.path },
   github: { title: "GitHub", path: siGithub.path },
   figma: { title: "Figma", path: siFigma.path },
+  notion: { title: "Notion", path: siNotion.path },
+  clickup: { title: "ClickUp", path: siClickup.path },
+  jira: { title: "Jira", path: siJira.path },
 };
