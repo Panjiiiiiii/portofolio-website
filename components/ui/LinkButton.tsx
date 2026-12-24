@@ -3,7 +3,11 @@ import { projectsCopy, type Project } from "@/data/projects";
 /** Live or repo URL button. Not rendered for private projects. */
 export function LinkButton({ project }: { project: Project }) {
   if (project.link.type === "private") return null;
-  const label = project.link.type === "live" ? projectsCopy.liveLabel : projectsCopy.repoLabel;
+  const label = {
+    live: projectsCopy.liveLabel,
+    demo: projectsCopy.demoLabel,
+    repo: projectsCopy.repoLabel,
+  }[project.link.type];
   return (
     <a
       href={project.link.url}

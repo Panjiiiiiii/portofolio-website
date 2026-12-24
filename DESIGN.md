@@ -115,5 +115,8 @@ English only, kept in `/data` so a second language can be added. Plain, specific
 - Pinned stage in Projects: one project at a time lets each mockup lead, with no overlay or new page.
 - Stepped timeline: Osmo-style, handles overlapping periods as parallel items.
 - Bottom dock under 768px: one-thumb navigation, 44px targets.
+- Work with me sits inside Contact: visitors read the offer right before the contact links, and 01-07 stays as is.
+- Hours in two time zones: international clients see the overlap without doing the math.
+- Contact me is the filled hero button: contact is the page's goal, and it jumps to Work with me.
 - Phosphor icons: one set with brand marks, no library-default look.
 - Parallax footer: closes the narrative, off for reduced motion.

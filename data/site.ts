@@ -38,7 +38,7 @@ export const about = {
   name: "Panji Putra Ardian",
   alias: "NJOEL",
   // Supplied by the owner, verbatim.
-  bio: "Panji Putra Ardian, known online as NJOEL. I'm a full-stack and mobile developer in Malang. I build web apps with Next.js and Laravel, and mobile apps with React Native (Expo). Currently Associate Developer at PT. Wahana Makmur Sejati.",
+  bio: "Panji Putra Ardian, known online as NJOEL. I'm a full-stack and mobile developer in Malang. I build web apps with Next.js and Laravel, and mobile apps with React Native (Expo). Currently Associate Developer at PT. Wahana Makmur Sejati. I also manage the projects I build: clear scope, agreed deadlines, and a weekly update so you always know where things stand.",
   portraitAlt:
     "Panji Putra Ardian in a maroon blazer, leaning forward with his hands on his hips",
   facts: [

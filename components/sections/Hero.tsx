@@ -7,6 +7,7 @@ import { AnchorButton, ButtonLink } from "@/components/ui/Button";
 import { CV_FILE } from "@/lib/cv-name";
 import { ScrollLink } from "@/components/ui/ScrollLink";
 import { hero, totalSections } from "@/data/site";
+import { workWithMe } from "@/data/work";
 import { loadGsap, prefersReducedMotion } from "@/lib/gsap";
 import { HeroObjects } from "./HeroObjects";
 
@@ -93,7 +94,7 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
           </p>
           <p className="mt-4 max-w-md text-lg text-fg md:text-xl">{hero.tagline}</p>
           <div className="mt-8 flex max-w-xl flex-wrap gap-3">
-            <ButtonLink href="#projects">{hero.ctaProjects}</ButtonLink>
+            <ButtonLink href="#projects" variant="secondary">{hero.ctaProjects}</ButtonLink>
             {/* Rendered only when public/cv holds the file at build time, so it is never a dead link */}
             {cvHref && (
               <AnchorButton href={cvHref} download={CV_FILE} aria-label={hero.ctaCvAria}>
@@ -101,9 +102,7 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
                 {hero.ctaCv}
               </AnchorButton>
             )}
-            <ButtonLink href="#contact" variant="secondary">
-              {hero.ctaContact}
-            </ButtonLink>
+            <ButtonLink href={`#${workWithMe.id}`}>{hero.ctaContact}</ButtonLink>
           </div>
         </div>
 

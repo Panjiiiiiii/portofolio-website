@@ -43,7 +43,7 @@ export function ProjectText({ project, index, total, showTitle = true, showCount
         {project.role} · {project.year}
       </p>
 
-      <p data-pj-text className="mt-6 max-w-[34rem] text-[17px] leading-relaxed">
+      <p data-pj-text className="mt-6 max-w-[34rem] text-[17px] leading-relaxed whitespace-pre-line">
         {project.description}
       </p>
 

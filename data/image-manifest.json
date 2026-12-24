@@ -58,5 +58,14 @@
     "frame": "laptop",
     "source": "cover.webp",
     "sourceHash": "8c9e506ad5a0c994d70bfc048ded2f7268da2027"
+  },
+  "order-queue-demo": {
+    "src": "/projects/order-queue-demo/frame.webp",
+    "width": 1440,
+    "height": 1024,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJYgAD4wQb3inawAA/u2z70X5mwPH2hQ7HtmQYCIKQ+G89RSeL+r+VFU2Ja+M4UHR1+Ra8qJSVpPBhIAAAA==",
+    "frame": "laptop",
+    "source": "cover.webp",
+    "sourceHash": "89a87084b202ae347eb78100d1b77c71583cc725"
   }
 }

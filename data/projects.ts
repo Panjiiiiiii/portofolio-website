@@ -4,7 +4,7 @@
 // To add a project:
 //  1. Put the screenshot at public/projects/<slug>/cover.webp (or cover.png / cover.jpg). That file is
 //     the source of truth and is never overwritten. Run `npm run assets`: it writes frame.webp next to it.
-//  2. Add an entry below, newest first.
+//  2. Add an entry below, newest first. Demos go last, after client work.
 //  frame: "laptop" or "monitor" (websites) or "phone" (mobile apps). Every frame of a kind is identical.
 //         The pipeline fits the screenshot to the frame size in data/frames.ts:
 //         laptop 1440x1024, phone 824x1830, monitor 1920x1080.
@@ -15,12 +15,14 @@
 //  trim:   optional { top, bottom, left, right } in pixels of the source, cut before scaling. Use it to
 //          remove browser tabs, address bar, scrollbar, taskbar or clock.
 //  link: { type: "live", url } shows a button, { type: "repo", url } shows a button,
+//        { type: "demo", url } shows a button for a demo that is not client work,
 //        { type: "private" } shows a "Private project" label with no button.
 
 import type { FrameKind } from "./frames.ts";
 
 export type ProjectLink =
   | { type: "live"; url: string }
+  | { type: "demo"; url: string }
   | { type: "repo"; url: string }
   | { type: "private" };
 
@@ -34,6 +36,7 @@ export type Project = {
   role: string;
   year: string;
   stack: string[];
+  /** "\n" starts a new line. */
   description: string;
   link: ProjectLink;
 };
@@ -49,7 +52,7 @@ export const projects: Project[] = [
     year: "2026",
     stack: ["Next.js", "TypeScript", "Supabase"],
     description:
-      "Zakat management app for Masjid Roudhotul Jannah, with separate access for admins, zakat collectors and neighborhood coordinators. It records donations, tracks rice stock and distribution, and exports Excel reports.",
+      "Problem: Zakat recipient data for each neighborhood (RT) was often miscommunicated, and reports were not real-time.\nWhat I built: An app for admins, collectors and RT coordinators to track donations and rice stock.\nResult: Transparent data that updates in real time and exports quickly.",
     link: { type: "private" },
   },
   {
@@ -73,7 +76,7 @@ export const projects: Project[] = [
     year: "2026",
     stack: ["Next.js", "TypeScript", "PostgreSQL"],
     description:
-      "Integrated system for a sugar business, covering measurer, finance and admin modules. I built the entire backend architecture.",
+      "Problem: Users could not see the measurer at work in every zone at once, so transactions were less transparent.\nWhat I built: The entire backend for the measurer, finance and admin modules.\nResult: One website that covers many zones and integrates with one device.",
     link: { type: "private" },
   },
   {
@@ -113,12 +116,25 @@ export const projects: Project[] = [
       "Exam website for Universitas Tribhuwana Tunggadewi's UKK. Features include exam point settings, answer keys, and token-based exam access.",
     link: { type: "private" },
   },
+  {
+    slug: "order-queue-demo",
+    frame: "laptop",
+    focusY: 0,
+    title: "Order & Queue Demo",
+    role: "Full-stack Developer",
+    year: "2026",
+    stack: ["Next.js", "Supabase"],
+    description:
+      "Problem: When a restaurant is crowded, orders are hard to manage.\nWhat I built: A POS demo with a live order queue and an owner view of daily sales and regular customers.\nStatus: Prototype with sample data, not client work.",
+    link: { type: "demo", url: "https://retail-ops-demo.vercel.app" },
+  },
 ];
 
 export const projectsCopy = {
   title: "Projects",
   privateLabel: "Private project",
   liveLabel: "Live site",
+  demoLabel: "Open demo",
   repoLabel: "Repository",
   indexLabel: "Project index",
   progressLabel: "Project progress",
