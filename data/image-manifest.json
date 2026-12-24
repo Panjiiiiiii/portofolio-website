@@ -1,9 +1,9 @@
 {
   "portrait": {
-    "src": "/images/njoel-portrait.webp",
+    "src": "/images/njoel-portrait-2.webp",
     "width": 1000,
     "height": 1250,
-    "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JQBdmUGUg2AAgpzyMEYMEAADOLEB/uizaZ+BSbs5TA5O9aQ/H8RVqGHEUZlxGm9uuCcVyvoh3wNbO/L4NR12zGbxrzV6df74gjPHhljsF/j4uj1fWjEBgU2edwEh6T129iju+o5IovoWShsgAAA=="
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoQABQAPu1iqU2ppaOiMAgBMB2JQBOmUBcAAb1gK6HNL5lKWyAA+3S/ssFaktl1soO2i1eGTSjqVX8W/LP6ua24jPFEsYpMcvvXRdEXYKr1CvvItHGn3PFt4UtKG2krSPT0s7IZzb4WMK7VH/xBtZXoBEnHQXsHPKrdR9E6BjkhagZAAAA="
   },
   "web-zakat": {
     "src": "/projects/web-zakat/frame.webp",

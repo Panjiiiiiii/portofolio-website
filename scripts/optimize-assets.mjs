@@ -1,7 +1,7 @@
 // Builds the site's images and writes /data/image-manifest.json (sizes, blur placeholders, hashes).
 //
 // Sources:
-//  - Portrait: assets/photo-personal.jpeg -> public/images/njoel-portrait.webp
+//  - Portrait: assets/photo-personal.jpeg -> public/images/njoel-portrait-2.webp
 //  - CV:       assets/cv/...              -> public/cv/ (copied byte for byte)
 //  - Projects: public/projects/<slug>/cover.webp is the SOURCE OF TRUTH, placed by the owner.
 //              It is only ever read. The cropped result goes to frame.webp in the same folder.
@@ -37,8 +37,9 @@ async function writeWebp(pipeline, dest, quality) {
 // 4:5 window defined in percent, so it works for any photo size.
 // w: window width as % of the source width. x, y: top-left of the window as % of the free space
 // (0 = left/top edge, 100 = right/bottom edge). The window is clamped to the image.
-const PORTRAIT_CROP = { x: 0, y: 0, w: 100 };
+const PORTRAIT_CROP = { x: 0, y: 78, w: 100 };
 
+// Rename the output (njoel-portrait-3 and so on) when the photo changes, or cached copies of the old one stay.
 const photoSrc = path.join(root, "assets", "photo-personal.jpeg");
 try {
   await fs.access(photoSrc);
@@ -62,8 +63,8 @@ try {
     .extract({ left, top, width: winW, height: winH })
     .resize(1000, 1250, { fit: "cover" });
   manifest["portrait"] = {
-    src: "/images/njoel-portrait.webp",
-    ...(await writeWebp(pipeline, out("images", "njoel-portrait.webp"), 82)),
+    src: "/images/njoel-portrait-2.webp",
+    ...(await writeWebp(pipeline, out("images", "njoel-portrait-2.webp"), 82)),
   };
   const kept = ((winW * winH) / (srcW * srcH)) * 100;
   console.log(
