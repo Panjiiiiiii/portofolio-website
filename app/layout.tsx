@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Geist, JetBrains_Mono } from "next/font/google";
-import { hero } from "@/data/site";
+import { metaDescription } from "@/data/site";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -24,7 +24,7 @@ const mono = JetBrains_Mono({
 });
 
 const title = "NJOEL | Panji Putra Ardian";
-const description = hero.tagline;
+const description = metaDescription;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

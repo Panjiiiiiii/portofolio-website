@@ -1,9 +1,8 @@
-import { Suspense } from "react";
 import { GithubLogo, InstagramLogo, LinkedinLogo } from "@phosphor-icons/react/dist/ssr";
 import { MagneticLink } from "@/components/ui/MagneticLink";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { cta, githubCopy, socials, type Social } from "@/data/contact";
-import { GithubContributions, GithubSkeleton } from "./GithubContributions";
+import { GithubContributions } from "./GithubContributions";
 
 // One icon set (Phosphor). Each icon is the brand mark of the link it sits on.
 const icons: Record<Social["id"], React.ReactNode> = {
@@ -19,9 +18,8 @@ export function Contact() {
       <div className="px-6 pt-[clamp(96px,12vw,180px)] md:px-12">
         <div className="mx-auto max-w-[1200px]">
           <SectionHeader index="06" title={githubCopy.title} id="github-title" />
-          <Suspense fallback={<GithubSkeleton />}>
-            <GithubContributions />
-          </Suspense>
+          {/* No Suspense: the page is static, so a fallback would only stay in the initial HTML */}
+          <GithubContributions />
         </div>
       </div>
 

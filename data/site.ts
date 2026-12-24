@@ -24,6 +24,10 @@ export const hero = {
   scrollCue: "Scroll",
 };
 
+// Search result and link preview text.
+export const metaDescription =
+  "Full-stack developer and project manager helping small agencies and businesses ship web projects. Based in Malang, Indonesia.";
+
 export const preloader = {
   label: "Initializing...",
   skip: "Skip",
@@ -40,7 +44,7 @@ export const about = {
   facts: [
     { label: "LOCATION", value: "Malang, Indonesia" },
     { label: "FOCUS", value: "Full-stack web & mobile" },
-    { label: "STATUS", value: "Available for projects & part-time job" },
+    { label: "STATUS", value: "Available for agency and client projects" },
   ],
 };
 

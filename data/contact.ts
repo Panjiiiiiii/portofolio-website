@@ -41,7 +41,6 @@ export const githubCopy = {
   more: "More",
   profileLink: "View GitHub profile",
   profileAria: "NJOEL on GitHub (opens in a new tab)",
-  loading: "Loading contribution data...",
   unavailable: "Contribution data unavailable",
   unavailableHint: "GitHub could not be reached. The profile link below still works.",
   empty: "No public contributions in the last year.",

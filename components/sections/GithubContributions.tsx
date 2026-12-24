@@ -159,19 +159,3 @@ export async function GithubContributions() {
     </div>
   );
 }
-
-/** Loading state shown while the data is fetched. No numbers. */
-export function GithubSkeleton() {
-  return (
-    <div className="mt-10" role="status" aria-live="polite">
-      <p className="font-mono text-[13px] text-muted">{githubCopy.loading}</p>
-      <div className="mt-6 overflow-hidden [--cell:12px] [--gap:3px] md:[--cell:16px] md:[--gap:4px]">
-        <div aria-hidden className="grid w-max grid-flow-col grid-rows-7 gap-[var(--gap)]">
-          {Array.from({ length: 53 * 7 }, (_, i) => (
-            <Cell key={i} level={0} />
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}
