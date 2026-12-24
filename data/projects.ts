@@ -89,7 +89,7 @@ export const projects: Project[] = [
     year: "2025 - 2026",
     stack: ["Laravel", "Vue", "MySQL"],
     description:
-      "Digital learning system for internal and client use. I developed and maintained user management, learning materials, evaluations, and learning progress reports.",
+      "Digital learning system for internal and client use. I developed and maintained user management, learning materials, evaluations, and learning progress reports. The link opens the company's landing page, not the system I worked on.",
     link: { type: "live", url: "https://sidigs.com" },
   },
   {
@@ -123,7 +123,7 @@ export const projects: Project[] = [
     title: "Order & Queue Demo",
     role: "Full-stack Developer",
     year: "2026",
-    stack: ["Next.js", "Supabase"],
+    stack: ["Next.js"],
     description:
       "Problem: When a restaurant is crowded, orders are hard to manage.\nWhat I built: A POS demo with a live order queue and an owner view of daily sales and regular customers.\nStatus: Prototype with sample data, not client work.",
     link: { type: "demo", url: "https://retail-ops-demo.vercel.app" },
